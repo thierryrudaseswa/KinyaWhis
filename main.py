@@ -13,6 +13,8 @@ import torch
 import webrtcvad  # Added for voice activity detection
 import noisereduce as nr  # Added for noise reduction
 
+import utils.transport
+import utils.session
 # Create the necessary folders
 os.makedirs("audio_inputs", exist_ok=True)
 os.makedirs("audio_outputs", exist_ok=True)
